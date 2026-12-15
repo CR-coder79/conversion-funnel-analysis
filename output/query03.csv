@@ -1,0 +1,9 @@
+device,month,visitors,home_to_search_pct,search_to_payment_pct,payment_to_confirm_pct,purchases
+Desktop,2015-01,15050,50.0,16.2,4.9,60
+Desktop,2015-02,15050,50.7,15.6,4.5,54
+Desktop,2015-03,15050,49.0,4.0,4.7,14
+Desktop,2015-04,15050,50.3,4.0,7.3,22
+Mobile,2015-01,7550,79.8,19.4,11.0,129
+Mobile,2015-02,7550,80.2,20.2,9.7,119
+Mobile,2015-03,7550,20.0,22.2,9.0,30
+Mobile,2015-04,7550,20.0,19.5,8.1,24

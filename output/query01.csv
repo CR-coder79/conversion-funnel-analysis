@@ -1,0 +1,5 @@
+page,users,pct_of_previous_step,pct_of_visitors,users_lost
+Home,90400,,100.0,
+Search,45200,50.0,50.0,45200.0
+Payment,6030,13.3,6.67,39170.0
+Confirmation,452,7.5,0.5,5578.0
